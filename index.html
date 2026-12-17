@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ishtar Motors | Cars for Sale, Import & Rental</title>
+   <link rel="stylesheet" href="style.css" />
+      <script src="main.js" defer></script>
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+<a href="index.html" class="logo">✴ Ishtar<span> Motors</span></a>
+      <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav id="nav">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="rentals.html">Rentals</a>
+        <a href="import.html">Import</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn">Book a Test Drive</a>
+    </header>
+
+    <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Find Your Perfect Car</h1>
+      <p>Buy, import, or rent premium vehicles with confidence.</p>
+      <div class="hero-buttons">
+        <a href="inventory.html" class="btn">Browse Inventory</a>
+        <a href="rentals.html" class="btn btn-outline">Rent a Car</a>
+      </div>
+    </section>
+
+    <!-- SEARCH BAR -->
+
+ <form class="search" action="inventory.html" method="get">
+  <select name="make" aria-label="Make">
+    <option value="" disabled selected>Make</option>
+    <option value="Toyota">Toyota</option>
+    <option value="Honda">Honda</option>
+    <option value="Kia">Kia</option>
+    <option value="Hyundai">Hyundai</option>
+    <option value="Mercedes">Mercedes-Benz</option>
+    <option value="Audi">Audi</option>
+    <option value="BMW">BMW</option>
+    <option value="Dodge">Dodge</option>
+  </select>
+
+  <select name="model" aria-label="Model">
+    <option value="" disabled selected>Model</option>
+    <optgroup label="Toyota">
+      <option>Camry</option>
+      <option>Corolla</option>
+      <option>Land Cruiser</option>
+      <option>Hilux</option>
+      <option>RAV4</option>
+    </optgroup>
+    <optgroup label="Honda">
+      <option>Civic</option>
+      <option>Accord</option>
+      <option>CR-V</option>
+    </optgroup>
+    <optgroup label="Kia">
+      <option>Cerato</option>
+      <option>Optima</option>
+      <option>Sportage</option>
+      <option>Sorento</option>
+    </optgroup>
+    <optgroup label="Hyundai">
+      <option>Elantra</option>
+      <option>Sonata</option>
+      <option>Tucson</option>
+    </optgroup>
+    <optgroup label="Mercedes-Benz">
+      <option>C-Class</option>
+      <option>E-Class</option>
+      <option>S-Class</option>
+      <option>GLE</option>
+    </optgroup>
+    <optgroup label="Audi">
+      <option>A4</option>
+      <option>A6</option>
+      <option>Q5</option>
+      <option>Q7</option>
+    </optgroup>
+    <optgroup label="BMW">
+      <option>3 Series</option>
+      <option>5 Series</option>
+      <option>X5</option>
+      <option>X6</option>
+    </optgroup>
+    <optgroup label="Dodge">
+      <option>Charger</option>
+      <option>Challenger</option>
+      <option>Durango</option>
+    </optgroup>
+  </select>
+
+  <select name="price" aria-label="Max Price">
+    <option value="" disabled selected>Max Price</option>
+    <option value="10000">$10,000</option>
+    <option value="20000">$20,000</option>
+    <option value="30000">$30,000</option>
+    <option value="50000">$50,000</option>
+  </select>
+
+  <button type="submit" class="btn">Search</button>
+</form>
+
+    <!-- HIGHLIGHTS -->
+    <section class="section">
+      <h2 class="section-title">What We Offer</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <h3>Cars for Sale</h3>
+          <p>Ready-to-drive cars with warranty.</p>
+          <a href="inventory.html">Browse inventory</a>
+        </div>
+        <div class="step-card">
+          <h3>Car Rentals</h3>
+          <p>Daily, weekly, and monthly rentals.</p>
+          <a href="rentals.html">See rental cars</a>
+        </div>
+        <div class="step-card">
+          <h3>Car Import</h3>
+          <p>Cars imported from USA, UAE, Korea, and more.</p>
+          <a href="import.html">Request a quote</a>
+        </div>
+      </div>
+    </section>
+
+   </main>
+
+    <footer class="footer">
+      <p>© 2026 Ishtar Motors. All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>

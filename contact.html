@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Ishtar Motors</title>
+    <link rel="stylesheet" href="style.css" />
+      <script src="main.js" defer></script>
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <a href="index.html" class="logo">✴ Ishtar<span> Motors</span></a>
+      <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="rentals.html">Rentals</a>
+        <a href="import.html">Import</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn">Book a Test Drive</a>
+    </header>
+
+    <main>
+
+    <main>
+
+      <section class="page-title">
+        <h1>Contact Us</h1>
+        <p>Visit us, call us, or send us a message</p>
+      </section>
+
+      <section class="section">
+        <div class="contact-grid">
+
+          <!-- معلومات التواصل -->
+          <div class="contact-info">
+            <h2>Main Branch</h2>
+            <address>
+              <p><strong>Address:</strong> Karrada, Baghdad, Iraq</p>
+              <p><strong>Phone:</strong> <a href="tel:+9647700000000">+964 770 000 0000</a></p>
+              <p><strong>Email:</strong> <a href="mailto:info@ishtarmotors.com">info@ishtarmotors.com</a></p>
+            </address>
+
+            <h2>Working Hours</h2>
+            <ul class="hours-list">
+              <li>Saturday to Thursday: 9:00 AM to 7:00 PM</li>
+              <li>Friday: Closed</li>
+            </ul>
+
+            <h2>Other Branches</h2>
+            <ul class="hours-list">
+              <li>Babil</li>
+              <li>Basra</li>
+              <li>Erbil</li>
+            </ul>
+          </div>
+
+          <!-- الفورم -->
+          <form class="contact-form" id="contactForm" action="#" method="post">
+            <h2>Send Us a Message</h2>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <div class="success-msg" id="contactMsg" role="status"></div>
+          </form>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Ishtar Motors. All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>

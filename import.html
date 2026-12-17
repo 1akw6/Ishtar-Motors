@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Import | Ishtar Motors</title>
+    <link rel="stylesheet" href="style.css" />
+      <script src="main.js" defer></script>
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <a href="index.html" class="logo">✴ Ishtar<span> Motors</span></a>
+      <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="inventory.html">Inventory</a>
+        <a href="rentals.html">Rentals</a>
+        <a href="import.html" aria-current="page">Import</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn">Book a Test Drive</a>
+    </header>
+
+    <main>
+
+    <!-- عنوان الصفحة -->
+    <section class="page-title">
+      <h1>Import Your Dream Car</h1>
+      <p>We find, buy, ship, and deliver your car to your door</p>
+    </section>
+
+    <!-- كيف نستورد -->
+    <section class="section">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps-grid">
+
+        <div class="step-card">
+          <span class="step-number">1</span>
+          <h3>Choose Your Car</h3>
+          <p>Tell us the make, model, year, and budget you want.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">2</span>
+          <h3>We Find &amp; Buy It</h3>
+          <p>We search auctions and dealers abroad and inspect the car for you.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">3</span>
+          <h3>Shipping &amp; Customs</h3>
+          <p>We handle shipping, paperwork, and customs clearance.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">4</span>
+          <h3>Delivery</h3>
+          <p>Your car is delivered to you, registered and ready to drive.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- الدول -->
+    <section class="section">
+      <h2 class="section-title">Where We Import From</h2>
+      <div class="origin-grid">
+        <div class="origin-card">USA</div>
+        <div class="origin-card">UAE</div>
+        <div class="origin-card">Korea</div>
+        <div class="origin-card">Japan</div>
+        <div class="origin-card">Germany</div>
+        <div class="origin-card">Canada</div>
+      </div>
+    </section>
+
+    <!-- لماذا نحن -->
+    <section class="section">
+      <h2 class="section-title">Why Import With Us</h2>
+      <ul class="why-list">
+        <li>Full inspection report before purchase</li>
+        <li>Transparent pricing, no hidden fees</li>
+        <li>Customs and paperwork handled for you</li>
+        <li>Shipping tracking from purchase to delivery</li>
+        <li>After-sales support</li>
+      </ul>
+    </section>
+
+    <!-- نموذج الطلب -->
+    <section class="section">
+  <h2 class="section-title">Request an Import Quote</h2>
+
+  <form class="import-form" id="importForm">
+    <input type="text" name="name" aria-label="Full Name" placeholder="Full Name" required />
+    <input type="tel" name="phone" aria-label="Phone Number" placeholder="Phone Number" required />
+    <input type="text" name="car" aria-label="Car (e.g. Toyota Camry)" placeholder="Car (e.g. Toyota Camry)" required />
+    <input type="text" name="year" aria-label="Year" placeholder="Year" />
+    <select name="country" aria-label="Import From">
+      <option value="" disabled selected>Import From</option>
+      <option>USA</option>
+      <option>UAE</option>
+      <option>Korea</option>
+      <option>Japan</option>
+      <option>Germany</option>
+      <option>Canada</option>
+    </select>
+    <input type="text" name="budget" aria-label="Budget (USD)" placeholder="Budget (USD)" />
+    <button type="submit" class="btn">Send Request</button>
+  </form>
+
+  <div class="success-msg" id="successMsg">
+  </div>
+</section>
+
+    <!-- الفوتر -->
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Ishtar Motors. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
